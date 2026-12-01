@@ -1,29 +1,62 @@
-<div style="display: inline_block">
-  <a href="https://github.com/gabs-andradev">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabs-andradev&layout=compact&theme=dracula&include_all_commits=true&count_private=true&show_icons=true"/>
-</div>
-    
-## 👋 Hello World, I’m Gabriel Andrade
-🌱 I'm a fullstack developer, with a special focus on PHP and JavaScript frameworks such as React and Vue.js
-- **Backend:** PHP (Laravel, Symfony), Node.js
-- **Frontend:** React, Vue.js
-- **Databases:** MySQL, Oracle, Postgres
-- **Tools:** Git, Docker, Jira
-- **Methodologies:** Scrum, Agile
-<div style="display: inline_block">
-  <img align="center" alt="Gabs-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Gabs-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Gabs-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Gabs-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gabs-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Gabs-Vue" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg">
-  <img align="center" alt="Gabs-Laravel" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg">
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Gabriel%20Andrade&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Fullstack%20Developer&descAlignY=56&descSize=18" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+reliable+software+end+to+end;Turning+business+rules+into+clean+systems;Clear+architecture.+Real+impact." />
+
 </div>
 
-##
+<br>
 
-<div> 
-  <a href = "mailto:7456gabriel@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/gabs-andradev/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
+```bash
+gabriel@github:~$ whoami
+```
+
+```yaml
+name:      Gabriel Andrade
+role:      Fullstack Developer
+focus:     [web platforms, APIs, system design]
+approach:  understand the problem first, then write the code
+mindset:   "Make it work, make it right, make it fast."
+```
+
+<br>
+
+```bash
+gabriel@github:~$ cat principles.md
+```
+
+> **Architecture with purpose** · every layer exists for a reason, from the database to the interface.
+>
+> **Code that lasts** · readable, tested and easy for the next person to maintain.
+>
+> **Product mindset** · technical decisions guided by what actually matters to users and business.
+>
+> **Team first** · agile rituals, clear communication and shared ownership of delivery.
+
+<br>
+
+```bash
+gabriel@github:~$ cat now.log
+```
+
+```diff
++ Designing scalable applications from backend to frontend
++ Refining architecture and development workflows
++ Always learning, always shipping
+```
+
+<br>
+
+```bash
+gabriel@github:~$ ./connect.sh
+```
+
+<div>
+  <a href="mailto:7456gabriel@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" /></a>
+  <a href="https://www.linkedin.com/in/gabs-andradev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
 </div>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=110&section=footer" />
